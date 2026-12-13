@@ -10,7 +10,7 @@ on:
 
       jobs:
         review:
-        run-on: ubuntu-latest
+        runs-on: ubuntu-latest
         steps:
           - name: Checkout reposit
             uses: actions/checkout@v4
