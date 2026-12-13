@@ -4,7 +4,7 @@ on:
   pull_request:
     types: [opened, reopened, syncronize]
 
-    permission:
+    permissions:
       content: read
       pull_request: write
 
