@@ -6,7 +6,7 @@ on:
 
     permissions:
       content: read
-      pull_request: write
+      pull_requests: write
 
       jobs:
         review:
